@@ -119,3 +119,16 @@ El proyecto ya está configurado para desplegarse como sitio estático. Comando 
 - Todo el contenido de ejemplo (nombre, proyectos, formación) son placeholders explícitos entre corchetes — reemplázalos antes de compartir el sitio.
 - No se incluyen clientes, empresas ni testimonios inventados.
 - Las tipografías (Fraunces, Instrument Sans) son gratuitas y de uso libre vía Google Fonts.
+
+
+## Arquitectura del sitio
+
+```mermaid
+flowchart LR
+  D[Datos centralizados] --> A[Componentes Astro]
+  A --> P[Páginas estáticas]
+  P --> B[Build dist]
+  B --> H[Hosting estático]
+```
+
+**Demostración local:** inicia el servidor, navega al listado de proyectos y abre una página de detalle. Las imágenes de ejemplo deben sustituirse por capturas reales antes de presentar el sitio como portafolio definitivo.
